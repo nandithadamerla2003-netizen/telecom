@@ -17,11 +17,9 @@ def run_pipeline():
     accuracy = evaluate(model, X_test, y_test)
     print(f"Model Accuracy: {accuracy}")
 
-    # Validation condition
+    # Validation model performance Accuracy >=75
     if accuracy < 0.75:
         raise Exception(f"Model accuracy below threshold: {accuracy}")
-    
-# model performance Accuracy >=7
     print("Pipeline executed successfully!")
 
 if __name__ == "__main__":
